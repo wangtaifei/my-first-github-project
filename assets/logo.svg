@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Lumo</title>
+  <desc id="desc">A white four-point sparkle on a violet-to-pink rounded square, with a lime accent.</desc>
+  <defs>
+    <linearGradient id="lumo-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6d4aff"/>
+      <stop offset="0.55" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#f472d0"/>
+    </linearGradient>
+    <radialGradient id="lumo-glow" cx="0.78" cy="0.16" r="0.72">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#lumo-bg)"/>
+  <rect width="64" height="64" rx="18" fill="url(#lumo-glow)"/>
+  <path fill="#fff" d="M31.5 11.5c2.2 11.4 7.6 16.8 19 19-11.4 2.2-16.8 7.6-19 19-2.2-11.4-7.6-16.8-19-19 11.4-2.2 16.8-7.6 19-19Z"/>
+  <circle cx="49" cy="15" r="4.15" fill="#c4ff67"/>
+</svg>
