@@ -73,6 +73,21 @@
     }, 520);
   }
 
+  document.querySelectorAll(".guide-action[data-prompt]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const prompt = button.dataset.prompt;
+      if (!prompt) return;
+
+      input.value = prompt;
+      sendMessage(input.value);
+      input.value = "";
+      document.querySelector("#chat").scrollIntoView({
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+        block: "start"
+      });
+    });
+  });
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const text = input.value.trim();
