@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumo · 把灵感变成下一步</title>
+  <meta name="description" content="Lumo 是一个轻量的 AI 助手交互演示。打开浏览器即可体验，输入只留在本机。">
+  <meta name="theme-color" content="#f4f8ff">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Lumo 首页">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Lumo</span>
+      </a>
+      <nav class="site-nav" aria-label="主要导航">
+        <a href="#features">能力</a>
+        <a href="#chat">对话演示</a>
+      </nav>
+      <a class="nav-cta" href="#chat">打开演示 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI ASSISTANT · 本地演示</p>
+          <h1 id="hero-title">把灵感，变成<span class="gradient">下一步</span></h1>
+          <p class="lead">Lumo 把散落的念头整理成清晰的行动。没有复杂配置，也不用 API Key——打开网页，就能开始你的第一次对话。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#chat">和 Lumo 聊聊 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-quiet" href="#features">探索它的能力</a>
+          </div>
+          <dl class="hero-facts" aria-label="项目特点">
+            <div><dt>0</dt><dd>外部依赖</dd></div>
+            <div><dt>100%</dt><dd>本地运行</dd></div>
+            <div><dt>1</dt><dd>个文件开始</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-label="Lumo 工作台预览">
+          <div class="preview-card">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span class="window-title">lumo — 灵感速记</span>
+              <span class="window-badge">PREVIEW</span>
+            </div>
+            <div class="preview-body">
+              <div class="bubble bubble-user">我有很多想法，却不知道先做什么。</div>
+              <div class="assistant-line">
+                <span class="mini-avatar" aria-hidden="true">✦</span>
+                <div class="bubble bubble-ai">先别急着全做完。告诉我今天最想推进的一件事，我陪你把它拆成三小步。</div>
+              </div>
+              <div class="mini-plan" aria-label="示例计划">
+                <div class="plan-item"><span>01</span><p><strong>先选一个目标</strong><small>今天只专注最重要的那件事</small></p></div>
+                <div class="plan-item"><span>02</span><p><strong>切到 30 分钟以内</strong><small>让第一步小到今天就能完成</small></p></div>
+                <div class="plan-item"><span>03</span><p><strong>写下一个动作</strong><small>然后关掉多余的分页，开始</small></p></div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-note" aria-hidden="true"><span>✦</span> 清晰，从一句话开始</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHY LUMO</p>
+          <h2 id="features-title">少一点杂乱，<span class="gradient">多一点专注。</span></h2>
+          <p>第一版不追求「什么都能做」，只把真正需要的三件事做好。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">✧</div>
+            <p class="card-index">01 / LIGHT</p>
+            <h3>轻盈，零负担</h3>
+            <p>纯 HTML、CSS 和 JavaScript。无需安装依赖，不需要 API Key，双击就能在浏览器里运行。</p>
+          </article>
+          <article class="feature-card feature-card-accent">
+            <div class="feature-icon" aria-hidden="true">↗</div>
+            <p class="card-index">02 / FOCUSED</p>
+            <h3>从念头到行动</h3>
+            <p>把模糊的困扰整理成可以迈出的第一步。试试让它帮你规划一天，或把想法列成清单。</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">◎</div>
+            <p class="card-index">03 / LOCAL</p>
+            <h3>输入留在设备里</h3>
+            <p>这是可自由改造的本地交互演示：回复由页面脚本生成，你的输入不会离开浏览器。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section chat-section" id="chat" aria-labelledby="chat-title">
+      <div class="container chat-layout">
+        <div class="chat-intro">
+          <p class="eyebrow">TRY IT YOURSELF</p>
+          <h2 id="chat-title">现在就<span class="gradient">试试看。</span></h2>
+          <p>在右侧输入一句话。你可以让它写一段自我介绍、规划今天，或者帮你把想法整理成清单。</p>
+          <div class="local-note">
+            <span class="note-icon" aria-hidden="true">i</span>
+            <p><strong>说明：</strong>这是静态网站的本地交互演示。回复来自预设脚本，并非真实的大模型生成。</p>
+          </div>
+        </div>
+
+        <div class="chat-panel">
+          <div class="chat-head">
+            <div class="chat-person"><span class="avatar" aria-hidden="true">✦</span><div><strong>Lumo</strong><span>你的灵感搭档</span></div></div>
+            <span class="online-pill"><i aria-hidden="true"></i> 本地在线</span>
+          </div>
+          <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="对话内容">
+            <div class="chat-message assistant">
+              <span class="avatar small" aria-hidden="true">✦</span>
+              <div class="message-bubble">你好，我是 Lumo。告诉我你现在想做什么——哪怕只是一个模糊的念头，也可以从一句话开始。</div>
+            </div>
+          </div>
+          <form class="chat-form" id="chat-form">
+            <label class="sr-only" for="chat-input">输入你的消息</label>
+            <input id="chat-input" name="message" type="text" maxlength="500" autocomplete="off" placeholder="例如：帮我规划今天的三件事…">
+            <button class="send-button" type="submit">发送 <span aria-hidden="true">↑</span></button>
+          </form>
+          <p class="chat-hint">按 Enter 发送 · 最多 500 字 · 输入不会被上传</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <a class="brand brand-footer" href="#top" aria-label="回到顶部">
+        <span class="brand-mark" aria-hidden="true">✦</span><span>Lumo</span>
+      </a>
+      <p>把灵感变成下一步。</p>
+      <p class="footer-meta">© 2026 wangtaifei · 在 GitHub 上开放构建</p>
+    </div>
+  </footer>
+</body>
+</html>

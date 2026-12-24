@@ -1,0 +1,11 @@
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependency folders (this project currently needs none)
+node_modules/
+
+# Local scratch files
+.work/
+*.log
